@@ -1,0 +1,16 @@
+{
+  "name": "becs",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\dev.ps1",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^7.0.3",
+    "electron": "^31.0.0",
+    "wait-on": "^9.0.1"
+  }
+}
